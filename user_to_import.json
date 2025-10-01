@@ -1,0 +1,10 @@
+{
+  "users": [
+    {
+      "localId": "khangulk7211",
+      "email": "khangulk7211@gmail.com",
+      "passwordHash": "alphalmg9898",
+      "passwordSalt": "salt"
+    }
+  ]
+}
